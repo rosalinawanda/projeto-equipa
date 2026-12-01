@@ -1,5 +1,5 @@
 # projeto equipa - ISCED-HUILA
 ## Elementos do grupo
-Chaquira Caunda
-Monica Tchipelo
 Rosalina Wanda
+Chaquira Caunda
+Ericson paulino
